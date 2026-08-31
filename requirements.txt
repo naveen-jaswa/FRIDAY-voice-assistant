@@ -1,0 +1,7 @@
+google-genai
+SpeechRecognition
+pyaudio
+pyttsx3
+pygame
+elevenlabs
+python-dotenv

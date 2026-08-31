@@ -1,0 +1,17 @@
+# Secrets — never commit your real API keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# OS / editor junk
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temp audio file created at runtime
+friday_tts.mp3
